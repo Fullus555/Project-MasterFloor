@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MasterFloor.MainPage"
+             Title="">
+
+    <ScrollView BackgroundColor="White">
+
+        <VerticalStackLayout Padding="20"
+                             Spacing="15">
+
+            <Grid ColumnDefinitions="*,Auto">
+
+                <HorizontalStackLayout Spacing="15">
+
+                    <Image Source="icon.png"
+                           HeightRequest="60"
+                           WidthRequest="60"
+                           Aspect="AspectFit"/>
+
+                    <Label Text="Партнёры"
+                           VerticalOptions="Center"
+                           FontSize="32"
+                           FontFamily="Segoe UI"
+                           FontAttributes="Bold"/>
+
+                </HorizontalStackLayout>
+
+                <Button Grid.Column="1"
+                        Text="Добавить"
+                        Clicked="OnAddClicked"
+                        HeightRequest="45"
+                        WidthRequest="140"
+                        CornerRadius="12"
+                        BackgroundColor="#67BA80"
+                        TextColor="White"/>
+
+            </Grid>
+
+            <CollectionView ItemsSource="{Binding Partners}">
+
+                <CollectionView.ItemTemplate>
+
+                    <DataTemplate>
+
+                        <Frame BackgroundColor="#F4E8D3"
+                               BorderColor="#67BA80"
+                               CornerRadius="15"
+                               Padding="15"
+                               Margin="0,5">
+                            
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Tapped="OnPartnerTapped"
+                                    CommandParameter="{Binding .}"/>
+                            </Frame.GestureRecognizers>
+
+                            <Grid ColumnDefinitions="*,Auto">
+
+                                <VerticalStackLayout Spacing="5">
+
+                                    <Label FontSize="20"
+                                           FontAttributes="Bold">
+
+                                        <Label.FormattedText>
+
+                                            <FormattedString>
+
+                                                <Span Text="{Binding TypeOfPartner}"/>
+                                                <Span Text=" | "/>
+                                                <Span Text="{Binding NameOfPartner}"/>
+
+                                            </FormattedString>
+
+                                        </Label.FormattedText>
+
+                                    </Label>
+
+                                    <Label Text="{Binding Director,
+                                            StringFormat='Директор: {0}'}"/>
+
+                                    <Label Text="{Binding Telephone,
+                                            StringFormat='Телефон: {0}'}"/>
+
+                                    <Label Text="{Binding Rating,
+                                            StringFormat='Рейтинг: {0}'}"/>
+                                    
+
+                                </VerticalStackLayout>
+                                <VerticalStackLayout>
+
+                                    <Label Grid.Column="1"
+                                       Text="{Binding Discount,
+                                        StringFormat='{0}%'}"
+                                       FontSize="26"
+                                       FontAttributes="Bold"
+                                       HorizontalOptions="End"
+                                       TextColor="#67BA80"
+                                       VerticalOptions="Start"/>
+        
+                                <Button Text="История продаж"
+                                        Clicked="OnHistoryClicked"
+                                        CommandParameter="{Binding .}"
+                                        WidthRequest="150"
+                                        HorizontalOptions="End"
+                                        HeightRequest="40"
+                                        BackgroundColor="#67BA80"
+                                        TextColor="White"/>
+                                </VerticalStackLayout>
+                            </Grid>
+                            
+
+                        </Frame>
+
+                    </DataTemplate>
+
+                </CollectionView.ItemTemplate>
+
+            </CollectionView>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

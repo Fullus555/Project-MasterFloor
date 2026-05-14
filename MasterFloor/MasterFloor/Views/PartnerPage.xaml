@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MasterFloor.Views.PartnerPage"
+    Title="">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20"
+                             Spacing="12">
+
+            <Label Text="{Binding PageTitle}"
+                   FontSize="30"
+                   FontAttributes="Bold"/>
+
+            <Entry Placeholder="Наименование"
+                   Text="{Binding Partner.NameOfPartner}"/>
+
+            <Picker Title="Тип партнёра"
+                    SelectedItem="{Binding SelectedType}">
+
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>ЗАО</x:String>
+                        <x:String>ООО</x:String>
+                        <x:String>ПАО</x:String>
+                        <x:String>ОАО</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+
+            </Picker>
+
+            <Entry Placeholder="Рейтинг"
+                   Keyboard="Numeric"
+                   Text="{Binding RatingText}"/>
+
+            <Entry Placeholder="Регион"
+                   Text="{Binding Partner.Region}"/>
+
+            <Entry Placeholder="Город"
+                   Text="{Binding Partner.City}"/>
+
+            <Entry Placeholder="Улица"
+                   Text="{Binding Partner.Street}"/>
+
+            <Entry Placeholder="Дом"
+                   Keyboard="Numeric"
+                   Text="{Binding Partner.HouseNumber, TargetNullValue=''}"/>
+
+            <Entry Placeholder="Индекс"
+                   Keyboard="Numeric"
+                   Text="{Binding Partner.Index, TargetNullValue=''}"/>
+
+            <Entry Placeholder="ИНН"
+                   Text="{Binding Partner.Tin}"/>
+
+            <Entry Placeholder="ФИО директора"
+                   Text="{Binding Partner.Director}"/>
+
+            <Entry Placeholder="Телефон"
+                   Text="{Binding Partner.Telephone}"/>
+
+            <Entry Placeholder="Email"
+                   Text="{Binding Partner.Email}"/>
+
+            <Button Text="Сохранить"
+                    Clicked="OnSaveClicked"
+                    HeightRequest="50"
+                    CornerRadius="15"
+                    BackgroundColor="#67BA80"
+                    TextColor="White"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

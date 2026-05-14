@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MasterFloor.Views.PartnerHistoryPage"
+             Title="">
+
+    <VerticalStackLayout Padding="20">
+
+        <Label Text="История продаж"
+               FontSize="30"
+               FontAttributes="Bold"/>
+
+        <CollectionView ItemsSource="{Binding History}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="0,5"
+                           Padding="10"
+                           CornerRadius="12"
+                           BorderColor="#67BA80"
+                           BackgroundColor="#F4E8D3">
+
+                        <VerticalStackLayout Spacing="5">
+
+                            <Label Text="{Binding ProductName}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"/>
+
+                            <Label Text="{Binding ProductQuantity,
+                           StringFormat='Количество: {0}'}"/>
+
+                            <Label Text="{Binding SaleDate,
+                           StringFormat='Дата продажи: {0:dd.MM.yyyy}'}"/>
+
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+
+</ContentPage>

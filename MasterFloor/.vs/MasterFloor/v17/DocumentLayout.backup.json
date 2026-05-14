@@ -1,0 +1,474 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\views\\partnerhistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\views\\partnerhistorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\views\\partnerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\views\\partnerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\views\\partnerhistorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\views\\partnerhistorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\services\\materialcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\services\\materialcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\partnerhistoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\partnerhistoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\materialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\materialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\partnerproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\partnerproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\views\\partnerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\views\\partnerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\productmaterialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\productmaterialtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\masterfloor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\masterfloor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\18960fe0d8344890b67f2ff77d0bdde1828b8ced7afc393835dc15380bb626aa\\IObjectReference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\viewmodels\\partnersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\viewmodels\\partnersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\models\\partnerdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\models\\partnerdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|s:\\timergazinkomyagin\\kom_tim_bd_2\\masterfloor\\masterfloor\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB2DA8C7-1C40-441E-B425-D08643356048}|MasterFloor\\MasterFloor.csproj|solutionrelative:masterfloor\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4a9b7e51-aa16-11d0-a8c5-00a0c921a4d2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PartnerHistoryItem.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\PartnerHistoryItem.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\PartnerHistoryItem.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\PartnerHistoryItem.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\PartnerHistoryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:16:37.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MaterialCalculator.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Services\\MaterialCalculator.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Services\\MaterialCalculator.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Services\\MaterialCalculator.cs",
+              "RelativeToolTip": "MasterFloor\\Services\\MaterialCalculator.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvzQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T09:07:07.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\MainPage.xaml.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MainPage.xaml.cs",
+              "RelativeToolTip": "MasterFloor\\MainPage.xaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAiwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:53:50.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MasterFloor\\MainPage.xaml",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MainPage.xaml",
+              "RelativeToolTip": "MasterFloor\\MainPage.xaml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAiwGYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-13T09:52:09.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PartnerHistoryPage.xaml",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerHistoryPage.xaml",
+              "RelativeDocumentMoniker": "MasterFloor\\Views\\PartnerHistoryPage.xaml",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerHistoryPage.xaml",
+              "RelativeToolTip": "MasterFloor\\Views\\PartnerHistoryPage.xaml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T08:52:26.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartnerHistoryPage.xaml.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerHistoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Views\\PartnerHistoryPage.xaml.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerHistoryPage.xaml.cs",
+              "RelativeToolTip": "MasterFloor\\Views\\PartnerHistoryPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T08:53:10.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartnerPage.xaml",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerPage.xaml",
+              "RelativeDocumentMoniker": "MasterFloor\\Views\\PartnerPage.xaml",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerPage.xaml",
+              "RelativeToolTip": "MasterFloor\\Views\\PartnerPage.xaml",
+              "ViewState": "AgIAADgAAAAAAAAAAAASwEgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-13T11:09:12.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MaterialType.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\MaterialType.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\MaterialType.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\MaterialType.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\MaterialType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:38:44.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Services\\ApiService.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Services\\ApiService.cs",
+              "RelativeToolTip": "MasterFloor\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:42:09.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\AppShell.xaml.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\AppShell.xaml.cs",
+              "RelativeToolTip": "MasterFloor\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:12:39.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PartnerPage.xaml.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerPage.xaml.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Views\\PartnerPage.xaml.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Views\\PartnerPage.xaml.cs",
+              "RelativeToolTip": "MasterFloor\\Views\\PartnerPage.xaml.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAQwBsBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:09:47.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\App.xaml.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\App.xaml.cs",
+              "RelativeToolTip": "MasterFloor\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:10:30.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\ProductType.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\ProductType.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\ProductType.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:07.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PartnerProduct.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\PartnerProduct.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\PartnerProduct.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\PartnerProduct.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\PartnerProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:38:55.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\Partner.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\Partner.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\Partner.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\Partner.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA8wCAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:38:48.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\MauiProgram.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MauiProgram.cs",
+              "RelativeToolTip": "MasterFloor\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:13:04.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MasterFloor\\AppShell.xaml",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\AppShell.xaml",
+              "RelativeToolTip": "MasterFloor\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-13T11:12:11.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\Product.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\Product.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:38:16.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductMaterialType.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\ProductMaterialType.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\ProductMaterialType.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\ProductMaterialType.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\ProductMaterialType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:02.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PartnersViewModel.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\ViewModels\\PartnersViewModel.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\ViewModels\\PartnersViewModel.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\ViewModels\\PartnersViewModel.cs",
+              "RelativeToolTip": "MasterFloor\\ViewModels\\PartnersViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:44:41.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MasterFloor.csproj",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MasterFloor.csproj",
+              "RelativeDocumentMoniker": "MasterFloor\\MasterFloor.csproj",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\MasterFloor.csproj",
+              "RelativeToolTip": "MasterFloor\\MasterFloor.csproj",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T09:35:50.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IObjectReference.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\18960fe0d8344890b67f2ff77d0bdde1828b8ced7afc393835dc15380bb626aa\\IObjectReference.cs",
+              "ToolTip": "C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\18960fe0d8344890b67f2ff77d0bdde1828b8ced7afc393835dc15380bb626aa\\IObjectReference.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAqwJ0AAAAnAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:12:13.175Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PartnerDisplay.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\PartnerDisplay.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\Models\\PartnerDisplay.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\Models\\PartnerDisplay.cs",
+              "RelativeToolTip": "MasterFloor\\Models\\PartnerDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:50:31.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "MasterFloor\\GlobalXmlns.cs",
+              "ToolTip": "S:\\timergazinKomyagin\\kom_tim_bd_2\\MasterFloor\\MasterFloor\\GlobalXmlns.cs",
+              "RelativeToolTip": "MasterFloor\\GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:53:45.862Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
